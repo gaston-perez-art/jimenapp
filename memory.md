@@ -1060,6 +1060,14 @@ Le ofrecieron a Jimena sumarse como coach, full time, al equipo de un programa d
 • [ ] 🔴 Llamada para escuchar la propuesta (confirmar zona horaria).
 • [ ] 🟡 Antes de aceptar, aclarar exclusividad: si es compatible con seguir con Método Raíz y las fundadoras.
 
+### 16/11/2026 — Historias educativas: ciclo menstrual, movimiento y hábitos
+
+Dos placas con foto de Jimena ("¿Sabías que moverte puede ayudarte…?" y "5 hábitos para acompañar tu cuerpo durante el ciclo"), en paleta lila, rosa empolvado y beige. Placas, fuentes HTML, secuencia sugerida y decisiones en `materiales/historias/ciclo-2026-11-16/`.
+
+**Criterios que quedan:**
+• **El mensaje incluye entrenar fuerza esos días, ajustando la carga, no suspenderla.** Es la postura de Jimena y la diferencia de las cuentas que dicen solo "descansá". Sin prometer efectos específicos que la evidencia no respalda.
+• **Dos placas solas se sienten vacías:** van con un video de gancho antes, una encuesta y un cierre con sticker de preguntas.
+
 ### 17/11/2026 — Historias de bastidores: "a veces la actitud hay que buscarla"
 
 Primera secuencia de historias de cercanía después del lanzamiento: una selfie de buen humor, dos videos contando que la mañana real fue difícil, una placa de autocuidado y un sticker de preguntas. Todo, con textos y decisiones, está en `materiales/historias/actitud-2026-11-17/`.

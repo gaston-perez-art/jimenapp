@@ -1,0 +1,17 @@
+@font-face{font-family:Lora;src:url(file:///usr/share/fonts/truetype/google-fonts/Lora-Variable.ttf);font-weight:400 700}
+@font-face{font-family:Lora;font-style:italic;src:url(file:///usr/share/fonts/truetype/google-fonts/Lora-Italic-Variable.ttf);font-weight:400 700}
+:root{
+  --lila:#B9A6D3; --lila-claro:#E6DDF1; --lila-osc:#5E4A7A;
+  --rosa:#E9C9C6; --rosa-claro:#F5E4E1;
+  --beige:#F4EDE4; --blanco:#FFFFFF; --texto:#3F3648;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{background:var(--beige);font-family:Poppins,sans-serif;color:var(--texto);position:relative}
+.serif{font-family:Lora,serif}
+.pill{display:inline-block;font:500 24px Poppins;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--lila-osc);background:var(--lila-claro);padding:12px 28px;border-radius:40px}
+.firma{position:absolute;left:0;right:0;bottom:150px;display:flex;align-items:center;justify-content:center;gap:18px}
+.firma img{width:58px;height:58px}
+.firma span{font:500 30px Lora;letter-spacing:.32em;color:var(--lila-osc)}
+.blob{position:absolute;border-radius:50%;filter:blur(2px)}
