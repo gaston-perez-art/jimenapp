@@ -1070,6 +1070,29 @@ Primera secuencia de historias de cercanía después del lanzamiento: una selfie
 • **Para que escriban se usa el sticker de preguntas, no texto suelto.** Si la cuenta responde poco, primero va una encuesta, que se contesta con un toque.
 • **Placa sin foto cuando la secuencia ya abrió con una foto de Jimena.**
 
+### 16-30/11/2026 — Dos interesadas del exterior: objeción de precio y seguimiento
+
+Dos interesadas del exterior recibieron cada una su presentación personalizada de "Método Raíz con clases en vivo · pack de 2 meses", con una clase de regalo si confirmaban antes de una fecha. Ninguna confirmó en el plazo. Las reglas y los mensajes que salieron de esto quedaron en `materiales/entrevista-inicial/seguimiento-y-objeciones.md`.
+
+> Anonimizado a propósito: el repo es público (ver `CLAUDE.md`). Los nombres, precios y presentaciones de cada una están en los artefactos de Jimena, no acá.
+
+**Interesada A.** A alguien que la recomendó le pareció caro, y se le bajó el precio una vez por mensaje. Contestó que le gustaba la propuesta pero que necesitaba hacer cuentas, y pidió hasta el fin de semana. No respondió en ese plazo. Al seguimiento del 30/11 contestó que arranca un programa gratis de 6 semanas por su trabajo y **que después empieza con Método Raíz**. Se le respondió que se le escribe a mediados de enero.
+
+**Interesada B.** Hizo clases de prueba. Se le mandó un seguimiento el 16/11, después de que pasara la fecha de la clase de regalo, manteniéndole el beneficio.
+
+**Lo que se aprendió:**
+• **Se bajó el precio sin saber qué le parecía caro.** Primero se pregunta qué la frena; si es pagar todo junto, alcanza con el pago mensual.
+• **Después del descuento, el pack de 3 clases por semana quedó más caro por clase que el de 2.** Un pack con más clases nunca puede salir más caro por clase.
+• **El precio internacional no era caro.** Estaba por debajo de lo que cuesta una clase virtual uno a uno en EEUU (USD 25-75 por sesión).
+• **Una presentación personalizada no puede llegar a otra persona.** Las dos interesadas se conocen y los precios eran distintos.
+
+### Pendientes nuevos del 30/11/2026 (seguimiento de interesadas)
+
+- [ ] 🟡 Escribirle a la interesada A a mediados de enero (su programa de 6 semanas termina alrededor del 11/01/2027).
+- [ ] 🟡 Ver si la interesada B respondió al seguimiento del 16/11.
+- [ ] 🟡 Definir el precio de 1 clase por semana con Método Raíz para el exterior (sugerencia: no menos de USD 18 por clase).
+- [ ] 🟢 Revisar que en todos los packs el precio por clase baje a medida que suben las clases.
+
 ### Pendientes nuevos del 13/10/2026 (promoción y clases en vivo)
 
 Detalle en la entrada "09-13/10/2026" de Decisiones de diseño.
