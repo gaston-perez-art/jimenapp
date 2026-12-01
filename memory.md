@@ -1051,6 +1051,15 @@ El orden es deliberado: **el método va antes que el precio**. Explicar cómo se
 
 ## Pendientes
 
+### 30/11/2026 — Propuesta laboral para sumarse como coach a un equipo
+
+Le ofrecieron a Jimena sumarse como coach, full time, al equipo de un programa de entrenamiento online. Todavía no se conocen las condiciones. El detalle, las preguntas pendientes y cómo se respondió están en `estrategia/propuesta-laboral-coach-equipo.md`.
+
+**Criterio que queda:** el repo es público, así que la propuesta se documenta **sin nombres ni mensajes textuales** de la persona que la hace ni de quien pasó el contacto.
+
+• [ ] 🔴 Llamada para escuchar la propuesta (confirmar zona horaria).
+• [ ] 🟡 Antes de aceptar, aclarar exclusividad: si es compatible con seguir con Método Raíz y las fundadoras.
+
 ### 17/11/2026 — Historias de bastidores: "a veces la actitud hay que buscarla"
 
 Primera secuencia de historias de cercanía después del lanzamiento: una selfie de buen humor, dos videos contando que la mañana real fue difícil, una placa de autocuidado y un sticker de preguntas. Todo, con textos y decisiones, está en `materiales/historias/actitud-2026-11-17/`.
